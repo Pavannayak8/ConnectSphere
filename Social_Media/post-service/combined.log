@@ -1,0 +1,781 @@
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-23T22:27:04.916Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-23T22:27:06.111Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-23T23:49:49.531Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-23T23:49:50.718Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-23T23:57:00.442Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-23T23:57:00.456Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-23T23:57:00.463Z"}
+{"level":"error","message":"Error in creating Post validateRegistration is not defined","service":"post-service","stack":"ReferenceError: validateRegistration is not defined\n    at createPost (C:\\Users\\Antaryami Nayak\\Desktop\\coding\\fullstack\\microservices_nodejs\\Social_Media\\post-service\\src\\controllers\\post-controller.js:8:23)\n    at Layer.handleRequest (C:\\Users\\Antaryami Nayak\\Desktop\\coding\\fullstack\\microservices_nodejs\\Social_Media\\post-service\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\Antaryami Nayak\\Desktop\\coding\\fullstack\\microservices_nodejs\\Social_Media\\post-service\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\Antaryami Nayak\\Desktop\\coding\\fullstack\\microservices_nodejs\\Social_Media\\post-service\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\Antaryami Nayak\\Desktop\\coding\\fullstack\\microservices_nodejs\\Social_Media\\post-service\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\Antaryami Nayak\\Desktop\\coding\\fullstack\\microservices_nodejs\\Social_Media\\post-service\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\Antaryami Nayak\\Desktop\\coding\\fullstack\\microservices_nodejs\\Social_Media\\post-service\\node_modules\\router\\index.js:295:15\n    at processParams (C:\\Users\\Antaryami Nayak\\Desktop\\coding\\fullstack\\microservices_nodejs\\Social_Media\\post-service\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\Antaryami Nayak\\Desktop\\coding\\fullstack\\microservices_nodejs\\Social_Media\\post-service\\node_modules\\router\\index.js:291:5)\n    at authenticateRequest (C:\\Users\\Antaryami Nayak\\Desktop\\coding\\fullstack\\microservices_nodejs\\Social_Media\\post-service\\src\\middleware\\authMiddleware.js:16:5)","timestamp":"2025-08-23T23:57:00.473Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-23T23:57:43.317Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-23T23:57:44.404Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-23T23:57:48.797Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-23T23:57:48.799Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-23T23:57:48.800Z"}
+{"0":"\"","1":"c","10":"i","11":"s","12":" ","13":"r","14":"e","15":"q","16":"u","17":"i","18":"r","19":"e","2":"o","20":"d","3":"n","4":"t","5":"e","6":"n","7":"t","8":"\"","9":" ","level":"warn","message":"Validation error","service":"post-service","timestamp":"2025-08-23T23:57:48.805Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-23T23:58:49.999Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-23T23:58:50.003Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-23T23:58:50.008Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true},"modify":{"content":true,"createdAt":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"68aa55ba56a7e0822e63145e","content":"new post created","createdAt":"2025-08-23T23:58:50.046Z","mediaIds":[],"updatedAt":"2025-08-23T23:58:50.046Z","user":"68a4645cd77600e6875c8adc"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"68aa55ba56a7e0822e63145e","content":"new post created","createdAt":"2025-08-23T23:58:50.046Z","mediaIds":[],"updatedAt":"2025-08-23T23:58:50.046Z","user":"68a4645cd77600e6875c8adc"},"level":"info","message":"Post created successfully","service":"post-service","timestamp":"2025-08-23T23:58:50.135Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:08:03.530Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:08:04.731Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:08:07.390Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:08:08.493Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:08:17.865Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:08:18.808Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:08:26.616Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:08:27.510Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:08:30.339Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:08:31.257Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:08:41.080Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:08:41.997Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:08:48.800Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:08:49.699Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:08:53.840Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:08:54.696Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:08:57.059Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:08:57.989Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:09:17.948Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:09:19.085Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:09:22.126Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:09:23.027Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:09:36.234Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:09:37.096Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:10:02.746Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:10:03.723Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:10:08.006Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:10:09.307Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:10:10.287Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:10:12.800Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:10:13.728Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:10:16.444Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:10:17.797Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:10:18.669Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:10:22.991Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:10:23.992Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:10:47.341Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:10:49.079Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:10:50.331Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:10:51.180Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:10:53.296Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:10:54.189Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:11:25.105Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:11:26.153Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:11:34.739Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:11:35.630Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:11:37.735Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:11:39.253Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:11:40.182Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:11:47.229Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:11:48.082Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:11:53.806Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:11:54.699Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:12:16.537Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:12:17.453Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:13:43.751Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:13:44.848Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:13:45.890Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:13:49.432Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:13:50.367Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:13:53.135Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:13:54.663Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:13:55.511Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:14:02.099Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:14:03.045Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:14:19.199Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:14:20.218Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:14:25.382Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:14:26.293Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:14:28.425Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:14:29.384Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:14:31.503Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:14:32.463Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:14:38.991Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:14:39.928Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:14:40.989Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:14:41.886Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:14:44.386Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:14:45.352Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:14:55.392Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:14:56.525Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:14:58.932Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:15:00.152Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:15:27.578Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:15:28.453Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:15:44.579Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:15:48.168Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:15:49.108Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:15:51.743Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:15:52.680Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:15:54.944Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:15:55.916Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:15:59.574Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:16:00.811Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:16:06.272Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:16:07.346Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:16:45.197Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:16:46.428Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:16:47.344Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:16:52.456Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:16:53.234Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:16:54.189Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:16:56.499Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:16:57.428Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:16:58.493Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:16:59.421Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:17:03.797Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:17:04.975Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:17:06.653Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:17:07.566Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:17:10.883Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:17:11.851Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:17:15.094Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:17:17.051Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:17:39.985Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:17:41.879Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:17:46.690Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:17:47.520Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:19:15.750Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:19:16.782Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-24T01:23:03.871Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T01:23:03.875Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-24T01:23:03.876Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true},"modify":{"content":true,"createdAt":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"68aa6977e9677faedea6dfcd","content":"Good morning","createdAt":"2025-08-24T01:23:03.904Z","mediaIds":[],"updatedAt":"2025-08-24T01:23:03.904Z","user":"68a4645cd77600e6875c8adc"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"68aa6977e9677faedea6dfcd","content":"Good morning","createdAt":"2025-08-24T01:23:03.904Z","mediaIds":[],"updatedAt":"2025-08-24T01:23:03.904Z","user":"68a4645cd77600e6875c8adc"},"level":"info","message":"Post created successfully","service":"post-service","timestamp":"2025-08-24T01:23:03.992Z"}
+{"level":"info","message":"received GET request to /api/posts/posts","service":"post-service","timestamp":"2025-08-24T01:23:17.781Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T01:23:17.783Z"}
+{"level":"info","message":"received GET request to /api/posts/posts","service":"post-service","timestamp":"2025-08-24T01:24:38.749Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T01:24:38.752Z"}
+{"level":"info","message":"received GET request to /api/posts/posts","service":"post-service","timestamp":"2025-08-24T01:24:40.052Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T01:24:40.054Z"}
+{"level":"info","message":"received GET request to /api/posts/posts","service":"post-service","timestamp":"2025-08-24T01:24:41.174Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T01:24:41.175Z"}
+{"level":"info","message":"received GET request to /api/posts/posts","service":"post-service","timestamp":"2025-08-24T01:24:42.224Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T01:24:42.225Z"}
+{"level":"info","message":"received GET request to /api/posts/posts","service":"post-service","timestamp":"2025-08-24T01:24:43.156Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T01:24:43.157Z"}
+{"level":"info","message":"received GET request to /api/posts/posts","service":"post-service","timestamp":"2025-08-24T01:24:44.096Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T01:24:44.097Z"}
+{"level":"info","message":"received GET request to /api/posts/posts","service":"post-service","timestamp":"2025-08-24T01:24:45.118Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T01:24:45.122Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:36:31.725Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:36:32.836Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:36:40.520Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:36:41.508Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T01:36:51.981Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T01:36:52.885Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:01:15.378Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:01:16.475Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:01:20.119Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:01:21.165Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:01:44.749Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:01:45.657Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:01:47.395Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:01:48.569Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:01:49.414Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:01:56.351Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:01:57.180Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:02:02.404Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:02:03.268Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:02:04.950Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:02:05.884Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:02:07.203Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:02:08.531Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:02:09.461Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:02:10.075Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:02:11.941Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:03:10.818Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:03:11.735Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:03:16.447Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:03:17.319Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:03:22.894Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:03:24.030Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:03:24.886Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:03:28.559Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:03:29.378Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:03:33.847Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:03:34.731Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:03:37.658Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:03:38.566Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:03:41.023Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:03:41.906Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:03:48.785Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:03:49.692Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:03:57.168Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:03:58.010Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:04:14.996Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:04:15.905Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:04:19.618Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:04:20.461Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:04:24.892Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:04:25.862Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:04:30.118Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:04:30.984Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:04:31.732Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:04:32.555Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:04:39.082Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:04:40.008Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:04:41.933Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:04:42.817Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:04:50.641Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:04:51.547Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:07:34.578Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:07:36.746Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:07:44.006Z"}
+{"error":"querySrv ECONNREFUSED _mongodb._tcp.cluster0.69cr4ui.mongodb.net","level":"error","message":"MongoDB connection error","service":"post-service","timestamp":"2025-08-24T02:07:44.022Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:13:19.359Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:13:20.779Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:13:25.137Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:13:26.412Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:13:29.569Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:13:30.650Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:13:32.990Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:13:34.095Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:14:35.542Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:14:36.939Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:14:53.402Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:14:54.921Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:14:56.019Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:15:01.096Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:15:02.165Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:15:12.034Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:15:14.159Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:15:15.202Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:15:17.003Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:15:18.251Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:15:20.356Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:15:21.532Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:15:23.322Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:15:24.448Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:15:25.716Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:15:26.890Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:16:21.197Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:16:22.518Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-24T02:17:01.562Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:17:01.563Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-24T02:17:01.565Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true},"modify":{"content":true,"createdAt":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"68aa761db4b3d259524fc5e9","content":"Happy Sunday","createdAt":"2025-08-24T02:17:01.583Z","mediaIds":[],"updatedAt":"2025-08-24T02:17:01.583Z","user":"68a4645cd77600e6875c8adc"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"68aa761db4b3d259524fc5e9","content":"Happy Sunday","createdAt":"2025-08-24T02:17:01.583Z","mediaIds":[],"updatedAt":"2025-08-24T02:17:01.583Z","user":"68a4645cd77600e6875c8adc"},"level":"info","message":"Post created successfully","service":"post-service","timestamp":"2025-08-24T02:17:01.722Z"}
+{"level":"info","message":"received GET request to /api/posts/posts","service":"post-service","timestamp":"2025-08-24T02:17:09.906Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:17:09.907Z"}
+{"level":"info","message":"received GET request to /api/posts/posts","service":"post-service","timestamp":"2025-08-24T02:17:33.525Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:17:33.525Z"}
+{"level":"info","message":"received GET request to /api/posts/posts","service":"post-service","timestamp":"2025-08-24T02:17:34.740Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:17:34.741Z"}
+{"level":"info","message":"received GET request to /api/posts/posts","service":"post-service","timestamp":"2025-08-24T02:17:35.823Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:17:35.823Z"}
+{"level":"info","message":"received GET request to /api/posts/posts","service":"post-service","timestamp":"2025-08-24T02:17:36.694Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:17:36.695Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-24T02:17:50.176Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:17:50.177Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-24T02:17:50.178Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true},"modify":{"content":true,"createdAt":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"68aa764eb4b3d259524fc5ed","content":"please smile","createdAt":"2025-08-24T02:17:50.181Z","mediaIds":[],"updatedAt":"2025-08-24T02:17:50.181Z","user":"68a4645cd77600e6875c8adc"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"68aa764eb4b3d259524fc5ed","content":"please smile","createdAt":"2025-08-24T02:17:50.181Z","mediaIds":[],"updatedAt":"2025-08-24T02:17:50.181Z","user":"68a4645cd77600e6875c8adc"},"level":"info","message":"Post created successfully","service":"post-service","timestamp":"2025-08-24T02:17:50.293Z"}
+{"level":"info","message":"received GET request to /api/posts/posts","service":"post-service","timestamp":"2025-08-24T02:17:55.539Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:17:55.540Z"}
+{"level":"info","message":"received GET request to /api/posts/posts","service":"post-service","timestamp":"2025-08-24T02:17:57.905Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:17:57.905Z"}
+{"level":"info","message":"received GET request to /api/posts/posts","service":"post-service","timestamp":"2025-08-24T02:17:58.876Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:17:58.877Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:18:19.649Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:18:21.087Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:18:28.327Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:18:29.393Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:18:30.532Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:18:44.964Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:18:46.178Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:20:01.163Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:20:02.801Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:20:05.430Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:20:06.540Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:20:16.657Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:20:17.690Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:23:01.827Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:23:02.925Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:23:04.774Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:23:05.710Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:23:06.978Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:23:07.790Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:23:10.496Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:23:11.363Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:23:19.841Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:23:20.760Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:23:32.059Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:23:32.993Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:23:40.427Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:23:41.351Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:23:44.486Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:23:45.382Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:23:46.649Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:23:47.597Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:23:50.609Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:23:51.513Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:23:56.025Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:23:57.665Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:23:58.561Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:23:59.522Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:24:00.461Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:24:12.807Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:24:13.932Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:24:17.881Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:24:18.722Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:24:19.962Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:24:20.825Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:24:34.365Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:24:35.350Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:24:37.999Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:24:38.931Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:24:46.480Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:24:47.404Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:24:48.132Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:24:49.045Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:24:59.089Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:25:00.016Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:25:05.298Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:25:06.217Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:25:08.422Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:25:09.329Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:25:16.482Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:25:18.377Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:25:19.319Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:25:20.668Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:25:21.730Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:25:22.656Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:25:37.434Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:25:38.391Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:25:43.511Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:25:44.990Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:25:45.906Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:25:49.439Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:25:50.307Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:25:52.042Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:25:52.963Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:25:57.466Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:25:59.036Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:26:07.412Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:26:08.262Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:26:17.138Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:26:18.328Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:27:25.766Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:27:27.084Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:27:40.710Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:27:41.676Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:27:46.337Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:27:47.222Z"}
+{"level":"info","message":"received GET request to /api/posts/all-posts","service":"post-service","timestamp":"2025-08-24T02:27:58.430Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:27:58.432Z"}
+{"level":"info","message":"received GET request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:28:53.640Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:28:53.642Z"}
+{"level":"info","message":"received GET request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:29:03.077Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:29:03.078Z"}
+{"level":"info","message":"received GET request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:29:04.236Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:29:04.237Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:30:04.814Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:30:06.051Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:46:34.170Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:46:35.291Z"}
+{"level":"info","message":"received DELETE request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:49:18.632Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:49:18.636Z"}
+{"level":"info","message":"Post deleted successfully","service":"post-service","timestamp":"2025-08-24T02:49:18.791Z"}
+{"level":"info","message":"received DELETE request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:49:24.444Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:49:24.445Z"}
+{"level":"info","message":"Post deleted successfully","service":"post-service","timestamp":"2025-08-24T02:49:24.523Z"}
+{"level":"info","message":"received DELETE request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:49:26.939Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:49:26.940Z"}
+{"level":"info","message":"Post deleted successfully","service":"post-service","timestamp":"2025-08-24T02:49:27.021Z"}
+{"level":"info","message":"received DELETE request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:49:28.333Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:49:28.334Z"}
+{"level":"info","message":"Post deleted successfully","service":"post-service","timestamp":"2025-08-24T02:49:28.433Z"}
+{"level":"info","message":"received DELETE request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:49:29.485Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:49:29.485Z"}
+{"level":"info","message":"Post deleted successfully","service":"post-service","timestamp":"2025-08-24T02:49:29.572Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:51:17.543Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:51:18.734Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:52:25.367Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:52:26.421Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:52:43.987Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:52:45.028Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:52:50.880Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:52:51.866Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:52:55.343Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:52:56.175Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:52:57.143Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:53:02.174Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:53:03.120Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:53:04.614Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:53:05.537Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:53:12.811Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:53:13.727Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:53:15.782Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:53:16.812Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:53:17.861Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:53:20.275Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:53:21.167Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:53:29.108Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:53:31.769Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:53:32.695Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:53:41.971Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:53:42.936Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:53:47.250Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:53:48.470Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:53:55.855Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:53:56.830Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:53:58.156Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:53:59.686Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:54:00.682Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:54:04.266Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:54:05.214Z"}
+{"level":"info","message":"received DELETE request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:54:20.281Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:54:20.281Z"}
+{"level":"info","message":"Post deleted successfully","service":"post-service","timestamp":"2025-08-24T02:54:20.473Z"}
+{"level":"info","message":"received DELETE request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:54:23.459Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:54:23.460Z"}
+{"level":"warn","message":"Post not found","service":"post-service","timestamp":"2025-08-24T02:54:23.585Z"}
+{"level":"info","message":"received DELETE request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:54:27.082Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:54:27.084Z"}
+{"level":"warn","message":"Post not found","service":"post-service","timestamp":"2025-08-24T02:54:27.167Z"}
+{"level":"info","message":"received DELETE request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:54:28.414Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:54:28.415Z"}
+{"level":"warn","message":"Post not found","service":"post-service","timestamp":"2025-08-24T02:54:28.492Z"}
+{"level":"info","message":"received DELETE request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:54:29.817Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:54:29.818Z"}
+{"level":"warn","message":"Post not found","service":"post-service","timestamp":"2025-08-24T02:54:29.903Z"}
+{"level":"info","message":"received GET request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:54:33.521Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:54:33.521Z"}
+{"level":"info","message":"received GET request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:54:40.224Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:54:40.225Z"}
+{"level":"info","message":"received GET request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:54:42.418Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:54:42.419Z"}
+{"level":"info","message":"received GET request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:54:44.652Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:54:44.653Z"}
+{"level":"info","message":"received GET request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:54:45.760Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:54:45.760Z"}
+{"level":"info","message":"received GET request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:55:30.523Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:55:30.525Z"}
+{"level":"info","message":"received GET request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:55:32.348Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:55:32.348Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:56:01.008Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:56:02.133Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T02:56:40.576Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T02:56:41.523Z"}
+{"level":"info","message":"received GET request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:56:50.727Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:56:50.728Z"}
+{"level":"info","message":"received GET request to /api/posts/68aa764eb4b3d259524fc5ed","service":"post-service","timestamp":"2025-08-24T02:56:54.657Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:56:54.658Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-24T02:57:11.368Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:57:11.369Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-24T02:57:11.370Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true},"modify":{"content":true,"createdAt":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"68aa7f87cdea67a9cc42a8f4","content":"hi cutie, smile","createdAt":"2025-08-24T02:57:11.392Z","mediaIds":[],"updatedAt":"2025-08-24T02:57:11.392Z","user":"68a4645cd77600e6875c8adc"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"68aa7f87cdea67a9cc42a8f4","content":"hi cutie, smile","createdAt":"2025-08-24T02:57:11.392Z","mediaIds":[],"updatedAt":"2025-08-24T02:57:11.392Z","user":"68a4645cd77600e6875c8adc"},"level":"info","message":"Post created successfully","service":"post-service","timestamp":"2025-08-24T02:57:11.471Z"}
+{"level":"info","message":"received GET request to /api/posts/68aa7f87cdea67a9cc42a8f4","service":"post-service","timestamp":"2025-08-24T02:58:06.442Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:58:06.443Z"}
+{"level":"info","message":"received GET request to /api/posts/68aa7f87cdea67a9cc42a8f4","service":"post-service","timestamp":"2025-08-24T02:58:13.002Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:58:13.003Z"}
+{"level":"info","message":"received GET request to /api/posts/68aa7f87cdea67a9cc42a8f4","service":"post-service","timestamp":"2025-08-24T02:58:14.166Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:58:14.167Z"}
+{"level":"info","message":"received DELETE request to /api/posts/68aa7f87cdea67a9cc42a8f4","service":"post-service","timestamp":"2025-08-24T02:58:21.375Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:58:21.375Z"}
+{"level":"info","message":"Post deleted successfully","service":"post-service","timestamp":"2025-08-24T02:58:21.543Z"}
+{"level":"info","message":"received DELETE request to /api/posts/68aa7f87cdea67a9cc42a8f4","service":"post-service","timestamp":"2025-08-24T02:58:24.663Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:58:24.664Z"}
+{"level":"warn","message":"Post not found","service":"post-service","timestamp":"2025-08-24T02:58:24.741Z"}
+{"level":"info","message":"received DELETE request to /api/posts/68aa7f87cdea67a9cc42a8f4","service":"post-service","timestamp":"2025-08-24T02:58:26.892Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:58:26.893Z"}
+{"level":"warn","message":"Post not found","service":"post-service","timestamp":"2025-08-24T02:58:26.970Z"}
+{"level":"info","message":"received GET request to /api/posts/68aa7f87cdea67a9cc42a8f4","service":"post-service","timestamp":"2025-08-24T02:58:30.791Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:58:30.792Z"}
+{"level":"info","message":"received GET request to /api/posts/68aa7f87cdea67a9cc42a8f4","service":"post-service","timestamp":"2025-08-24T02:58:33.915Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T02:58:33.915Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:00:18.850Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T03:00:19.971Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:01:43.294Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T03:01:44.617Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:01:54.671Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T03:01:55.835Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:02:09.001Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T03:02:09.961Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:02:17.965Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T03:02:18.901Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:02:38.849Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T03:02:39.724Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:02:46.829Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T03:02:47.876Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:02:53.236Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T03:02:54.138Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:03:03.977Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T03:03:05.009Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:03:05.957Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T03:03:06.856Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:03:08.045Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T03:03:09.004Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:03:10.939Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T03:03:11.908Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:03:27.209Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T03:03:28.130Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:03:34.231Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:03:35.825Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T03:03:36.772Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:03:53.456Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T03:03:54.575Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:04:04.823Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T03:04:06.116Z"}
+{"level":"info","message":"received DELETE request to /api/posts/68aa7f87cdea67a9cc42a8f4","service":"post-service","timestamp":"2025-08-24T03:05:38.180Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T03:05:38.183Z"}
+{"level":"warn","message":"Post not found","service":"post-service","timestamp":"2025-08-24T03:05:38.283Z"}
+{"level":"info","message":"received GET request to /api/posts/all-posts","service":"post-service","timestamp":"2025-08-24T03:06:01.481Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T03:06:01.481Z"}
+{"level":"info","message":"received DELETE request to /api/posts/68aa761db4b3d259524fc5e9","service":"post-service","timestamp":"2025-08-24T03:06:26.436Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-24T03:06:26.437Z"}
+{"level":"warn","message":"Unauthorized Access as user is not owner of post","service":"post-service","timestamp":"2025-08-24T03:06:26.513Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:06:37.843Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:06:39.575Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T03:06:40.535Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:08:37.057Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T03:08:38.203Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-24T03:09:05.239Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-24T03:09:06.171Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-28T10:49:04.682Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-28T10:49:06.350Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-28T11:05:51.417Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-28T11:05:51.426Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-28T11:05:51.431Z"}
+{"0":"\"","1":"m","10":" ","11":"i","12":"s","13":" ","14":"n","15":"o","16":"t","17":" ","18":"a","19":"l","2":"e","20":"l","21":"o","22":"w","23":"e","24":"d","3":"d","4":"i","5":"a","6":"I","7":"d","8":"s","9":"\"","level":"warn","message":"Validation error","service":"post-service","timestamp":"2025-08-28T11:05:51.458Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-28T11:06:21.297Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-28T11:06:24.207Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-28T11:06:26.635Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-28T11:06:29.297Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-28T11:06:29.297Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-28T11:06:29.299Z"}
+{"0":"\"","1":"m","10":" ","11":"m","12":"u","13":"s","14":"t","15":" ","16":"b","17":"e","18":" ","19":"a","2":"e","20":"n","21":" ","22":"a","23":"r","24":"r","25":"a","26":"y","3":"d","4":"i","5":"a","6":"I","7":"d","8":"s","9":"\"","level":"warn","message":"Validation error","service":"post-service","timestamp":"2025-08-28T11:06:29.306Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-28T11:06:50.187Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-28T11:06:50.191Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-28T11:06:50.194Z"}
+{"0":"\"","1":"m","10":" ","11":"m","12":"u","13":"s","14":"t","15":" ","16":"b","17":"e","18":" ","19":"a","2":"e","20":"n","21":" ","22":"a","23":"r","24":"r","25":"a","26":"y","3":"d","4":"i","5":"a","6":"I","7":"d","8":"s","9":"\"","level":"warn","message":"Validation error","service":"post-service","timestamp":"2025-08-28T11:06:50.199Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-28T11:06:59.655Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-28T11:07:02.398Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-28T11:07:04.533Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-28T11:07:04.533Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-28T11:07:04.536Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-28T11:07:04.581Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true},"modify":{"content":true,"createdAt":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"68b0385891cd8584c6e37c0c","content":"post created with an image","createdAt":"2025-08-28T11:07:04.550Z","mediaIds":["68b035ee5d86b02138d645c4"],"updatedAt":"2025-08-28T11:07:04.550Z","user":"68a4659eded5fb834c3d7f3f"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"68b0385891cd8584c6e37c0c","content":"post created with an image","createdAt":"2025-08-28T11:07:04.550Z","mediaIds":["68b035ee5d86b02138d645c4"],"updatedAt":"2025-08-28T11:07:04.550Z","user":"68a4659eded5fb834c3d7f3f"},"level":"info","message":"Post created successfully","service":"post-service","timestamp":"2025-08-28T11:07:04.792Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-28T12:36:18.371Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-28T17:37:37.447Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-28T17:37:37.453Z"}
+{"level":"error","message":"Unhandled Rejection at :[object Promise] , reason: [object Promise]","service":"post-service","timestamp":"2025-08-28T17:37:37.454Z"}
+{"error":"Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/","level":"error","message":"MongoDB connection error","service":"post-service","timestamp":"2025-08-28T17:38:07.418Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-28T17:38:44.875Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-28T17:38:44.879Z"}
+{"level":"error","message":"Unhandled Rejection at :[object Promise] , reason: [object Promise]","service":"post-service","timestamp":"2025-08-28T17:38:44.880Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-28T17:38:46.609Z"}
+{"level":"error","message":"Error connecting to RabbitMQ ExceptionHandler is not defined","service":"post-service","stack":"ReferenceError: ExceptionHandler is not defined\n    at connectRabbitmq (C:\\Users\\Antaryami Nayak\\Desktop\\coding\\fullstack\\microservices_nodejs\\Social_Media\\post-service\\src\\utils\\rabbitmq.js:14:28)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async startServer (C:\\Users\\Antaryami Nayak\\Desktop\\coding\\fullstack\\microservices_nodejs\\Social_Media\\post-service\\src\\server.js:42:9)","timestamp":"2025-08-28T17:39:46.010Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-28T17:39:46.015Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-28T17:39:47.674Z"}
+{"level":"error","message":"Error connecting to RabbitMQ ExceptionHandler is not defined","service":"post-service","stack":"ReferenceError: ExceptionHandler is not defined\n    at connectRabbitmq (C:\\Users\\Antaryami Nayak\\Desktop\\coding\\fullstack\\microservices_nodejs\\Social_Media\\post-service\\src\\utils\\rabbitmq.js:14:28)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async startServer (C:\\Users\\Antaryami Nayak\\Desktop\\coding\\fullstack\\microservices_nodejs\\Social_Media\\post-service\\src\\server.js:42:9)","timestamp":"2025-08-28T17:40:14.727Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-28T17:40:14.731Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-28T17:40:16.352Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-28T17:40:38.396Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-28T17:40:38.400Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-28T17:40:39.483Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-28T17:47:16.500Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-28T17:47:16.508Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-28T17:47:18.284Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-28T17:48:00.089Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-28T17:48:00.090Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-28T17:48:00.091Z"}
+{"0":"\"","1":"c","10":"l","11":"e","12":"n","13":"g","14":"t","15":"h","16":" ","17":"m","18":"u","19":"s","2":"o","20":"t","21":" ","22":"b","23":"e","24":" ","25":"l","26":"e","27":"s","28":"s","29":" ","3":"n","30":"t","31":"h","32":"a","33":"n","34":" ","35":"o","36":"r","37":" ","38":"e","39":"q","4":"t","40":"u","41":"a","42":"l","43":" ","44":"t","45":"o","46":" ","47":"3","48":"0","49":" ","5":"e","50":"c","51":"h","52":"a","53":"r","54":"a","55":"c","56":"t","57":"e","58":"r","59":"s","6":"n","60":" ","61":"l","62":"o","63":"n","64":"g","7":"t","8":"\"","9":" ","level":"warn","message":"Validation error","service":"post-service","timestamp":"2025-08-28T17:48:00.098Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-28T17:48:11.115Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-28T17:48:11.116Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-28T17:48:11.117Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true},"modify":{"content":true,"createdAt":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"68b0965bad51671b8bbcbff8","content":"post created with stark image ","createdAt":"2025-08-28T17:48:11.134Z","mediaIds":["68b035ee5d86b02138d645c4"],"updatedAt":"2025-08-28T17:48:11.134Z","user":"68a4659eded5fb834c3d7f3f"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"68b0965bad51671b8bbcbff8","content":"post created with stark image ","createdAt":"2025-08-28T17:48:11.134Z","mediaIds":["68b035ee5d86b02138d645c4"],"updatedAt":"2025-08-28T17:48:11.134Z","user":"68a4659eded5fb834c3d7f3f"},"level":"info","message":"Post created successfully","service":"post-service","timestamp":"2025-08-28T17:48:11.227Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T03:20:32.505Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T03:20:32.515Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:06:43.891Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:06:43.896Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:06:44.835Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:08:28.611Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:08:28.621Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:08:30.154Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:08:37.829Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:08:37.833Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:08:39.089Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:08:40.743Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:08:40.748Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:08:41.978Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:08:42.753Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:08:42.759Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:08:43.974Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:08:47.953Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:08:47.958Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:08:49.174Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:09:04.463Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:09:04.468Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:09:05.672Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:09:08.444Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:09:08.448Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:09:09.695Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:09:26.450Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:09:26.455Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:09:27.735Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:10:04.847Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:10:04.852Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:10:05.918Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:10:05.924Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:10:07.152Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:10:10.476Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:10:10.480Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:10:11.614Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:10:16.008Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:10:16.012Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:10:17.291Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:10:19.437Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:10:19.442Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:10:21.218Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:10:34.653Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:10:34.659Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:10:36.174Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:35:39.404Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:35:39.416Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:35:40.832Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:35:41.968Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:35:41.973Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:35:43.736Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:35:43.743Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:35:44.906Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:35:48.544Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:35:48.553Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:35:50.203Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:35:50.207Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:35:51.382Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:36:03.831Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:36:03.836Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:36:05.131Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:36:06.735Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:36:06.740Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:36:07.748Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:36:08.809Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:36:08.814Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:36:10.012Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:36:10.887Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:36:10.891Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:36:12.108Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:36:22.919Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:36:22.923Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:36:24.746Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:36:24.750Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:36:25.972Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:36:45.553Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:36:45.557Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:36:47.053Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:43:52.952Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:43:52.962Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:43:54.311Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:45:00.695Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:45:00.699Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:45:01.930Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T21:45:28.190Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T21:45:28.194Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T21:45:29.129Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-29T22:22:56.307Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-29T22:22:56.314Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-29T22:22:56.316Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true},"modify":{"content":true,"createdAt":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"68b2284080e6813587b42062","content":"mark zucker berg ","createdAt":"2025-08-29T22:22:56.359Z","mediaIds":["68b22805a1faf7f0511fb6ca"],"updatedAt":"2025-08-29T22:22:56.359Z","user":"68a4659eded5fb834c3d7f3f"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"68b2284080e6813587b42062","content":"mark zucker berg ","createdAt":"2025-08-29T22:22:56.359Z","mediaIds":["68b22805a1faf7f0511fb6ca"],"updatedAt":"2025-08-29T22:22:56.359Z","user":"68a4659eded5fb834c3d7f3f"},"level":"info","message":"Post created successfully","service":"post-service","timestamp":"2025-08-29T22:22:56.538Z"}
+{"level":"info","message":"received GET request to /api/posts/all-posts","service":"post-service","timestamp":"2025-08-29T22:23:17.219Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-29T22:23:17.220Z"}
+{"level":"info","message":"received DELETE request to /api/posts/68b22805a1faf7f0511fb6ca","service":"post-service","timestamp":"2025-08-29T22:25:20.359Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-29T22:25:20.360Z"}
+{"level":"info","message":"received DELETE request to /api/posts/68b2284080e6813587b42062","service":"post-service","timestamp":"2025-08-29T22:25:55.287Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-29T22:25:55.288Z"}
+{"level":"info","message":"Event published: post.deleted","service":"post-service","timestamp":"2025-08-29T22:25:55.421Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-29T22:33:08.078Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-29T22:33:08.083Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-29T22:33:08.084Z"}
+{"0":"\"","1":"c","10":"l","11":"e","12":"n","13":"g","14":"t","15":"h","16":" ","17":"m","18":"u","19":"s","2":"o","20":"t","21":" ","22":"b","23":"e","24":" ","25":"l","26":"e","27":"s","28":"s","29":" ","3":"n","30":"t","31":"h","32":"a","33":"n","34":" ","35":"o","36":"r","37":" ","38":"e","39":"q","4":"t","40":"u","41":"a","42":"l","43":" ","44":"t","45":"o","46":" ","47":"3","48":"0","49":" ","5":"e","50":"c","51":"h","52":"a","53":"r","54":"a","55":"c","56":"t","57":"e","58":"r","59":"s","6":"n","60":" ","61":"l","62":"o","63":"n","64":"g","7":"t","8":"\"","9":" ","level":"warn","message":"Validation error","service":"post-service","timestamp":"2025-08-29T22:33:08.104Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-29T22:33:19.496Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-29T22:33:19.497Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-29T22:33:19.498Z"}
+{"0":"\"","1":"c","10":"l","11":"e","12":"n","13":"g","14":"t","15":"h","16":" ","17":"m","18":"u","19":"s","2":"o","20":"t","21":" ","22":"b","23":"e","24":" ","25":"l","26":"e","27":"s","28":"s","29":" ","3":"n","30":"t","31":"h","32":"a","33":"n","34":" ","35":"o","36":"r","37":" ","38":"e","39":"q","4":"t","40":"u","41":"a","42":"l","43":" ","44":"t","45":"o","46":" ","47":"3","48":"0","49":" ","5":"e","50":"c","51":"h","52":"a","53":"r","54":"a","55":"c","56":"t","57":"e","58":"r","59":"s","6":"n","60":" ","61":"l","62":"o","63":"n","64":"g","7":"t","8":"\"","9":" ","level":"warn","message":"Validation error","service":"post-service","timestamp":"2025-08-29T22:33:19.500Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T22:33:47.717Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T22:33:47.728Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T22:33:49.269Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T22:33:50.604Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T22:33:50.608Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T22:33:52.016Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-29T22:33:53.307Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-29T22:33:53.309Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-29T22:33:53.310Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true},"modify":{"content":true,"createdAt":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"68b22ad1e6eed25cf6b1b3f8","content":"Brave wallpare of a man climbing mountain","createdAt":"2025-08-29T22:33:53.325Z","mediaIds":["68b22a79d1effffb21eb35e2"],"updatedAt":"2025-08-29T22:33:53.325Z","user":"68a4659eded5fb834c3d7f3f"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"68b22ad1e6eed25cf6b1b3f8","content":"Brave wallpare of a man climbing mountain","createdAt":"2025-08-29T22:33:53.325Z","mediaIds":["68b22a79d1effffb21eb35e2"],"updatedAt":"2025-08-29T22:33:53.325Z","user":"68a4659eded5fb834c3d7f3f"},"level":"info","message":"Post created successfully","service":"post-service","timestamp":"2025-08-29T22:33:53.450Z"}
+{"level":"info","message":"received GET request to /api/posts/all-posts","service":"post-service","timestamp":"2025-08-29T22:34:02.027Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-29T22:34:02.027Z"}
+{"level":"info","message":"received DELETE request to /api/posts/68b22ad1e6eed25cf6b1b3f8","service":"post-service","timestamp":"2025-08-29T22:34:54.680Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-29T22:34:54.681Z"}
+{"level":"info","message":"Event published: post.deleted","service":"post-service","timestamp":"2025-08-29T22:34:54.806Z"}
+{"level":"info","message":"received GET request to /api/posts/all-posts","service":"post-service","timestamp":"2025-08-29T22:35:04.508Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-29T22:35:04.509Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T23:30:12.609Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T23:30:12.618Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T23:30:13.832Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T23:30:18.675Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T23:30:18.683Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T23:30:19.621Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T23:30:20.878Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T23:30:20.885Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T23:30:21.760Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T23:30:32.546Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T23:30:32.560Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T23:30:33.417Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T23:30:41.412Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T23:30:41.417Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T23:30:42.349Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T23:30:47.731Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T23:30:47.736Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T23:30:48.745Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T23:31:13.999Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T23:31:14.004Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T23:31:15.303Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T23:31:19.089Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T23:31:19.101Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T23:31:19.908Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T23:31:26.219Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T23:31:26.224Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T23:31:27.097Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T23:31:28.215Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T23:31:28.219Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T23:31:29.217Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T23:31:35.908Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T23:31:35.918Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T23:31:36.734Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T23:31:36.738Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T23:31:37.680Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T23:31:42.837Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T23:31:42.842Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T23:31:43.725Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-29T23:49:17.995Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-29T23:49:18.007Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-29T23:49:18.011Z"}
+{"level":"info","message":"Event published: post.created","service":"post-service","timestamp":"2025-08-29T23:49:18.210Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true},"modify":{"content":true,"createdAt":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"68b23c7ef80a21e94b50cba7","content":"Search Service","createdAt":"2025-08-29T23:49:18.085Z","mediaIds":[],"updatedAt":"2025-08-29T23:49:18.085Z","user":"68a4659eded5fb834c3d7f3f"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"68b23c7ef80a21e94b50cba7","content":"Search Service","createdAt":"2025-08-29T23:49:18.085Z","mediaIds":[],"updatedAt":"2025-08-29T23:49:18.085Z","user":"68a4659eded5fb834c3d7f3f"},"level":"info","message":"Post created successfully","service":"post-service","timestamp":"2025-08-29T23:49:18.217Z"}
+{"level":"info","message":"Connected to RabbitMq","service":"post-service","timestamp":"2025-08-29T23:55:07.728Z"}
+{"level":"info","message":"post-server is running on port 3002","service":"post-service","timestamp":"2025-08-29T23:55:07.733Z"}
+{"level":"info","message":"MongoDB connected","service":"post-service","timestamp":"2025-08-29T23:55:08.892Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-29T23:56:46.412Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-29T23:56:46.415Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-29T23:56:46.417Z"}
+{"level":"info","message":"Event published: post.created","service":"post-service","timestamp":"2025-08-29T23:56:46.535Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true},"modify":{"content":true,"createdAt":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"68b23e3e16711016ee3bce53","content":"Search Service edited","createdAt":"2025-08-29T23:56:46.441Z","mediaIds":[],"updatedAt":"2025-08-29T23:56:46.441Z","user":"68a4659eded5fb834c3d7f3f"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"68b23e3e16711016ee3bce53","content":"Search Service edited","createdAt":"2025-08-29T23:56:46.441Z","mediaIds":[],"updatedAt":"2025-08-29T23:56:46.441Z","user":"68a4659eded5fb834c3d7f3f"},"level":"info","message":"Post created successfully","service":"post-service","timestamp":"2025-08-29T23:56:46.540Z"}
+{"level":"info","message":"received GET request to /api/posts/all-posts","service":"post-service","timestamp":"2025-08-29T23:57:20.204Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-29T23:57:20.213Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-29T23:59:32.764Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-29T23:59:32.776Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-29T23:59:32.778Z"}
+{"level":"info","message":"Event published: post.created","service":"post-service","timestamp":"2025-08-29T23:59:32.905Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true},"modify":{"content":true,"createdAt":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"68b23ee416711016ee3bce57","content":"Search Service 2","createdAt":"2025-08-29T23:59:32.813Z","mediaIds":[],"updatedAt":"2025-08-29T23:59:32.813Z","user":"68a4659eded5fb834c3d7f3f"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"68b23ee416711016ee3bce57","content":"Search Service 2","createdAt":"2025-08-29T23:59:32.813Z","mediaIds":[],"updatedAt":"2025-08-29T23:59:32.813Z","user":"68a4659eded5fb834c3d7f3f"},"level":"info","message":"Post created successfully","service":"post-service","timestamp":"2025-08-29T23:59:32.913Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-30T00:01:12.694Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-30T00:01:12.710Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-30T00:01:12.713Z"}
+{"level":"info","message":"Event published: post.created","service":"post-service","timestamp":"2025-08-30T00:01:12.858Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true},"modify":{"content":true,"createdAt":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"68b23f4816711016ee3bce59","content":"Search Service 1","createdAt":"2025-08-30T00:01:12.755Z","mediaIds":[],"updatedAt":"2025-08-30T00:01:12.755Z","user":"68a4659eded5fb834c3d7f3f"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"68b23f4816711016ee3bce59","content":"Search Service 1","createdAt":"2025-08-30T00:01:12.755Z","mediaIds":[],"updatedAt":"2025-08-30T00:01:12.755Z","user":"68a4659eded5fb834c3d7f3f"},"level":"info","message":"Post created successfully","service":"post-service","timestamp":"2025-08-30T00:01:12.865Z"}
+{"level":"info","message":"received POST request to /api/posts/create-post","service":"post-service","timestamp":"2025-08-30T00:01:43.045Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-30T00:01:43.047Z"}
+{"level":"info","message":"Create Post Api end point hit","service":"post-service","timestamp":"2025-08-30T00:01:43.049Z"}
+{"level":"info","message":"Event published: post.created","service":"post-service","timestamp":"2025-08-30T00:01:43.140Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true},"modify":{"content":true,"createdAt":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"68b23f6716711016ee3bce5b","content":"Search Service 2","createdAt":"2025-08-30T00:01:43.052Z","mediaIds":[],"updatedAt":"2025-08-30T00:01:43.052Z","user":"68a4659eded5fb834c3d7f3f"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"68b23f6716711016ee3bce5b","content":"Search Service 2","createdAt":"2025-08-30T00:01:43.052Z","mediaIds":[],"updatedAt":"2025-08-30T00:01:43.052Z","user":"68a4659eded5fb834c3d7f3f"},"level":"info","message":"Post created successfully","service":"post-service","timestamp":"2025-08-30T00:01:43.143Z"}
+{"level":"info","message":"received GET request to /api/posts/all-posts","service":"post-service","timestamp":"2025-08-30T00:03:09.427Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-30T00:03:09.434Z"}
+{"level":"info","message":"received DELETE request to /api/posts/68b23f6716711016ee3bce5b","service":"post-service","timestamp":"2025-08-30T00:03:21.662Z"}
+{"level":"info","message":"Request body, [object Object]","service":"post-service","timestamp":"2025-08-30T00:03:21.664Z"}
+{"level":"info","message":"Event published: post.deleted","service":"post-service","timestamp":"2025-08-30T00:03:21.849Z"}
